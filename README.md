@@ -19,6 +19,13 @@ You need [Bun](https://bun.sh) (`curl -fsSL https://bun.sh/install | bash`) or N
 
 Live site: https://same-but-different.vercel.app. Each push to `main` deploys the site. If the build fails, the last good version stays online.
 
+## Setup
+1. Follow Bun instructions OR click on live link above
+2. Select characteristics for "Left person" by clicking on the preferred features. Modifications user is able to make: Skin tone, Race / ethnicity, Gender, Age, Ability, Religion, Sexual orientation, and Class / education. The avatar of the character will change upon most feature changes.
+3. Select characteristics for "Right person" by clicking on the preferred features.
+4. Between the two built people, there is a menu with different situations: Finishing college, Getting hired, Getting promoted, Equal pay, Getting a loan, Quality health care, and Recognized by AI. One or more of these categories will be bolded. The user can cycle through and click each category to learn about the different statistics the user's created people will experience in the real world. Within each bolded category, there is a fact card along with its direct source as a link at the end. NOTE: some categories do not bold upon character creation - that is due to the fact that real data comes with many gaps, which in itself is a finding!
+5. User can play around and create different people with same traits and only one or two differing traits, and learn about the differences people of varying characteristics experience in these life categories.
+
 ## Where to work
 | You work on | Files |
 |---|---|
