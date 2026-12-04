@@ -6,8 +6,19 @@ export default function FactCard({ fact, who, cite }: { fact: Fact; who?: string
   const gap = isGap(fact);
   const citation = `${fact.source_title}${fact.year ? `, ${fact.year}` : ''}`;
   const label = `[${cite ?? '?'}]`;
+  // What Read aloud (Accessibility menu) says for this card.
+  const finding = isFinding(fact);
+  const comparison = gap || finding ? '' : formatComparison(fact);
+  const speech = [
+    who && `${who}:`,
+    gap ? `No data for ${fact.group}.` : `${fact.group}${fact.traits.length > 1 ? ', intersection' : ''}${finding ? ', finding' : ''}.`,
+    comparison && `${comparison}.`,
+    sentence(fact.statement),
+    `Source ${cite ?? ''}: ${citation}.`,
+    fact.source_url && 'Press Enter to open the source.',
+  ].filter(Boolean).join(' ');
   return (
-    <div className={`fact${gap ? ' gap' : ''}`}>
+    <div className={`fact${gap ? ' gap' : ''}`} data-tts={speech}>
       <div className="meta">
         {who && <span>{who} · </span>}
         {gap ? 'No data' : fact.traits.length > 1 ? 'Intersection' : fact.group}
@@ -27,3 +38,5 @@ export default function FactCard({ fact, who, cite }: { fact: Fact; who?: string
     </div>
   );
 }
+
+const sentence = (s: string) => (/[.!?]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`);

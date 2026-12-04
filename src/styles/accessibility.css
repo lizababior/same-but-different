@@ -1,0 +1,49 @@
+/* Accessibility menu (src/components/AccessibilityMenu.astro) and Read aloud marks (src/scripts/accessibility.ts). */
+
+.header-tools { position: relative; display: flex; align-items: center; gap: 8px; margin-left: auto; }
+/* The `hidden` attribute must win over the display values below. */
+.a11y-menu [hidden], .tts-caption[hidden] { display: none !important; }
+
+/* the button */
+.a11y-button { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px 0 12px; background: none; border: var(--border) solid var(--line); border-radius: var(--pill); font-weight: 600; font-size: 14px; }
+.a11y-button:hover, .a11y-button[aria-expanded='true'] { border-color: var(--ink); }
+.a11y-icon, .a11y-chevron { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.a11y-icon circle { fill: currentColor; stroke: none; }
+.a11y-chevron { width: 14px; height: 14px; transition: transform var(--dur) var(--ease-out); }
+.a11y-button[aria-expanded='true'] .a11y-chevron { transform: rotate(180deg); }
+/* How many settings are on. Black circle, so it does not depend on color. */
+.a11y-badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: var(--pill); background: var(--ink); color: var(--bg); font-size: 12px; font-weight: 700; line-height: 1; }
+
+/* the panel */
+/* Placed under the right end of .header-tools; 64px = the page padding on both sides. */
+.a11y-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; width: min(360px, calc(100vw - 64px)); display: grid; gap: 8px; padding: 14px; background: var(--bg); border: var(--border) solid var(--ink); border-radius: var(--radius-lg); box-shadow: 0 12px 32px rgb(0 0 0 / 0.16); }
+.a11y-title { margin: 0 0 2px; font-weight: 700; font-size: 16px; }
+.a11y-switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 10px 12px; text-align: left; background: none; border: var(--border) solid var(--line); border-radius: var(--radius); }
+.a11y-switch:hover { border-color: var(--ink); }
+.a11y-switch[aria-checked='true'] { border-color: var(--ink); background: var(--soft); }
+.a11y-switch-text { display: grid; gap: 2px; }
+.a11y-switch-label { font-weight: 700; font-size: 14px; }
+.a11y-switch-desc { font-size: 12px; line-height: 1.35; color: var(--muted); }
+/* On/off shows three ways: thumb position, filled track, and the word ON or OFF. */
+.a11y-state { display: grid; justify-items: center; gap: 3px; flex: none; }
+.a11y-track { position: relative; width: 40px; height: 22px; border-radius: var(--pill); border: var(--border) solid var(--ink); background: var(--bg); transition: background var(--dur) var(--ease-out); }
+.a11y-thumb { position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); transition: transform var(--dur) var(--ease-out); }
+.a11y-switch[aria-checked='true'] .a11y-track { background: var(--ink); }
+.a11y-switch[aria-checked='true'] .a11y-thumb { transform: translateX(18px); background: var(--bg); }
+.a11y-state-text { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.a11y-keys { font-size: 12px; border-top: var(--border) solid var(--line); padding-top: 10px; margin-top: 2px; }
+.a11y-keys-title { margin: 0 0 6px; font-weight: 700; color: var(--muted); }
+.a11y-keys dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 10px; margin: 0; align-items: center; }
+.a11y-keys dt { white-space: nowrap; }
+.a11y-keys dd { margin: 0; color: var(--muted); }
+.a11y-panel kbd { display: inline-block; min-width: 20px; padding: 0 5px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; background: var(--soft); font: 700 11px/17px var(--font); text-align: center; }
+.a11y-note { margin: 0; font-size: 12px; color: var(--muted); }
+
+/* Read aloud: where you are. Dashed = the section, solid = the item. */
+[data-tts-here='section'] { outline: 3px dashed var(--ink) !important; outline-offset: 6px; }
+[data-tts-here='item'] { outline: 3px solid var(--ink) !important; outline-offset: 3px; }
+
+/* Read aloud captions: what is being said, bottom left. Clicks go through it. */
+.tts-caption { position: fixed; left: 16px; bottom: 16px; z-index: 30; display: grid; gap: 2px; max-width: min(520px, calc(100vw - 32px)); padding: 8px 14px 10px; background: var(--ink); color: var(--bg); border-radius: var(--radius); box-shadow: 0 8px 24px rgb(0 0 0 / 0.2); font-size: 13px; font-weight: 600; line-height: 1.4; pointer-events: none; }
+.tts-caption-label { font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.7; }
+#tts-caption-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }

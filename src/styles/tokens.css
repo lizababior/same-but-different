@@ -38,3 +38,11 @@
   --soft: #1c1c1c;
   --avatar-bg: #f2f2f2;
 }
+
+/* Colorblind-friendly colors (Accessibility menu). Blue from the Okabe-Ito palette instead of yellow: it stays
+   different from both black and white for every type of color blindness. Explorer.css adds the ≠ marks and
+   numbered skin tones, so nothing depends on color alone. */
+:root[data-colorblind] {
+  --mark: #0072b2;
+  --mark-ink: #ffffff;
+}
