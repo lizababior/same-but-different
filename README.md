@@ -59,5 +59,5 @@ Last update: 2026-11-02. Maintenance plan: not decided. Contact: not decided.
 ## License
 Code: MIT (`LICENSE`). Fact data and site text: CC BY 4.0 (`LICENSE-DATA.md`).
 
-## AI use
-The team uses AI tools (Claude) for help with the prototype, research and code. The `ai-chats/` folder has copies of all conversations.
+## AI disclosure
+AI tools were used to help with research, writing and code. The team reviewed and checked all content and facts. The `ai-chats/` folder has copies of all conversations with AI tools.
