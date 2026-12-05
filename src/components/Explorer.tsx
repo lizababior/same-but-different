@@ -21,7 +21,7 @@ export default function Explorer({ facts }: { facts: Fact[] }) {
   const areas = useMemo(() => compare(a, b, withData), [a, b, withData]);
   const cites = useMemo(() => citationNumbers(facts), [facts]);
   const picked = areas.find((c) => c.area === selected);
-  const current = (picked && hasFacts(picked) ? picked : undefined) ?? areas.find(differs);
+  const current = (picked && differs(picked) ? picked : undefined) ?? areas.find(differs);
 
   function reset() {
     setA(blankPerson());
@@ -70,15 +70,11 @@ function Side({ label, person, other, shirt, onChange }: { label: string; person
   );
 }
 
-/** True when at least one fact (or gap) in this area applies to one of the two people. */
-const hasFacts = (c: AreaComparison) => c.onlyA.length + c.onlyB.length + c.both.length + c.gaps.length > 0;
-
+/** Only areas where the two people get different facts can be selected. Shared facts show under "Both" inside them. */
 function AreaRow({ c, selected, onSelect }: { c: AreaComparison; selected: boolean; onSelect: () => void }) {
-  const available = hasFacts(c);
   return (
-    <button type="button" className={`area${selected ? ' sel' : ''}`} aria-pressed={selected} disabled={!available} onClick={onSelect}>
+    <button type="button" className={`area${selected ? ' sel' : ''}`} aria-pressed={selected} disabled={!differs(c)} onClick={onSelect}>
       <span className="lbl">{areaLabel(c.area)}</span>
-      {available && !differs(c) && <span className="counts muted">same for both</span>}
     </button>
   );
 }
