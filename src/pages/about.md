@@ -9,7 +9,7 @@ Same But Different shows two people side by side. You give the two people the sa
 
 ## How to use it
 1. Go to **Explore**. At the start, the two people are the same.
-2. Change one trait on one side. For example, select **Woman** for the left person and **Man** for the right person. A trait that only one person has is yellow. On the other side, the same option has a dashed border.
+2. Change one trait on one side. For example, select **Man** for the right person (both people start as women). A trait that only one person has is yellow. On the other side, the same option has a dashed border.
 3. Look at the list of life areas in the middle. Select an area to see its facts. If an area says "same for both", the facts in it apply to both people. If you cannot select an area, we have no facts for these traits in it.
 4. Read the facts below the list. They are in groups: **Only the left person**, **Only the right person** and **Both**. If there are many facts, scroll the list.
 5. Read each fact card:
