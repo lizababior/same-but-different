@@ -35,9 +35,9 @@ export type Person = {
   class: string[];
 };
 
-// Both people start as women in their 20s, so a fact about one gender never shows up for only one side by default.
+// Both people start as Asian women in their 20s, so a fact about one race or gender never shows up for only one side by default.
 export const blankPerson = (): Person => ({
-  skin: 2, race: null, gender: 'woman', age: '20s', ability: [], faith: null, orient: null, class: [],
+  skin: 2, race: 'asian', gender: 'woman', age: '20s', ability: [], faith: null, orient: null, class: [],
 });
 
 const skinTag = (skin: number) => (skin <= 1 ? 'skin:light' : skin >= 4 ? 'skin:dark' : 'skin:mid');
