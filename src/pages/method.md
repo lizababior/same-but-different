@@ -4,16 +4,14 @@ title: Method
 ---
 # Method
 
-<p class="todo">Owner: to be decided. Replace this page.</p>
-
 ## Where the numbers come from
-Which datasets and studies we use, and why we prefer primary sources.
+To establish empirical credibility, our site draws its statistics from authoritative primary sources including federal agency datasets, peer-reviewed audit and field studies, and original benchmark evaluations of commercial AI systems. We prioritize primary sources over secondary news summaries or opinion pieces because primary research provides direct, unedited access to original data collection methods, sample sizes, and demographic definitions. This helps avoid the potential selective framing that often occurs when statistics are re-interpreted secondhand. We also only used data that was published within the last ten years to keep facts more present, and we ensure that users can verify the exact methodological context behind each disparity. Users also have access to our full source list and each fact card is associated with a direct link to the source as well.
 
 ## How we compare two people
-How a fact applies to a person, and what "2.9× as likely (16.4% vs 5.7%)" means.
+To compare two people, our site starts by holding all traits equal except for the one or two differences the user selects, then checks our dataset for empirical facts that match each person's specific trait profile across the six life areas we focus on. A fact applies to a person whenever their selected traits match the demographic group measured in the underlying study. When a study documents an intersectional group (such as Black women rather than race or gender alone), we prioritize that more specific evidence over single-trait averages. Rather than collapsing these findings into an artificial composite score, we display the exact raw numbers directly from the source. For example, "2.9× as likely (16.4% vs 5.7%)" means that in the cited study, one person's group experienced that outcome at a rate of 16.4% compared to 5.7% for the comparison group. 
 
 ## How we check a fact
-The team member who adds a fact compares each number with its original source. The notes for each fact give the page or table, and the counts when we calculated a number.
+To prevent transcription errors and ensure every statistic is fully auditable, each fact goes through a strict verification process before entering our dataset. The team member adding a fact cross-checks every percentage, rate, or disparity directly against the original primary source and confirms that the study was published within the last ten years and accurately reflects the measured demographic group. Each row in our dataset includes structured notes recording the exact page number, figure, or table where the statistic appears so users can locate it quickly. Also, automated schema checks during our build process verifies that no fact can be published without valid formatting and a traceable citation.
 
 ## Limits
-Group facts are not predictions about one person. Correlation is not cause. Some groups have no data (see Gaps).
+Our dataset aggregates findings from various sources, each using different methodologies, sample sizes, and demographic definitions. Because group-level statistics describe broader patterns rather than predictions about a single individual, correlation should not be mistaken for causation. While curating these sources, we excluded statistics older than ten years to prevent outdated data from misrepresenting current conditions. However, because existing studies do not measure all groups equally, this recency filter left noticeable holes and uneven empirical coverage, particularly at under-researched intersections involving disability, religion, and sexual orientation (see Gaps). Because measurement blind spots shift burdens onto marginalized groups, we chose to surface these missing statistics explicitly rather than hiding them, treating each data gap as an important finding in itself that shows where institutional research falls short.
