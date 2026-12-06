@@ -54,7 +54,7 @@ This screenshot shows the first prototype. The prototype is not online. The live
 Liza Babior · Nicholas Adams · Christine Manoukian · Anthony Huynh · Macylene De Leon
 
 ## Maintenance
-Last update: 2026-11-02. Maintenance plan: not decided. Contact: not decided.
+Last update: 2026-12-06. Maintenance plan: update yearly as new data is made available. Contact: Christine Manoukian (see more info below).
 
 ## License
 Code: MIT (`LICENSE`). Fact data and site text: CC BY 4.0 (`LICENSE-DATA.md`).
