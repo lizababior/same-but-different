@@ -59,5 +59,9 @@ Last update: 2026-12-06. Maintenance plan: update yearly as new data is made ava
 ## License
 Code: MIT (`LICENSE`). Fact data and site text: CC BY 4.0 (`LICENSE-DATA.md`).
 
+## CONTACT
+Christine Manoukian
+christinemanoukian18@gmail.com
+
 ## AI disclosure
 AI tools were used to help with research, writing and code. The team reviewed and checked all content and facts. The `ai-chats/` folder has copies of all conversations with AI tools.
