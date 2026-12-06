@@ -1,4 +1,4 @@
-##All our sources rewritten in consistent formatting. See more in data/facts.csv and research/data-sources.md
+## All our sources rewritten in consistent formatting. See more in data/facts.csv and research/data-sources.md
 
 U.S. Census Bureau — Income in the United States: 2025 (P60-289) (2025) — https://www.census.gov/library/publications/2026/demo/p60-289.html
 
