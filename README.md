@@ -65,3 +65,6 @@ christinemanoukian18@gmail.com
 
 ## AI disclosure
 AI tools were used to help with research, writing and code. The team reviewed and checked all content and facts. The `ai-chats/` folder has copies of all conversations with AI tools.
+
+## A Note on Why
+This project is a surface level overview of the real intersectional disparities that are faced by everyday Americans belonging to marginalized groups. We make no claims of why these disadvantages exist, only that they do exist and it is important to acknowledge them. Rather this tool should encourage us to ask what the causes of such statistics are, why they began, and what we can do. Keeping these facts in mind can help us to make more conscious decisions in how we treat others and engage with our government and bring about a more equitable society.
