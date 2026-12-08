@@ -1,0 +1,45 @@
+---
+// Accessibility dropdown in the header: Read aloud (speech + arrow-key navigation) and colorblind-friendly colors.
+// The logic is in src/scripts/accessibility.ts. The styles are in src/styles/accessibility.css.
+---
+<div class="a11y-menu" id="a11y-menu">
+  <button type="button" class="a11y-button" id="a11y-button" aria-expanded="false" aria-controls="a11y-panel">
+    <svg class="a11y-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2" /><path d="M4 8.5l8 1.5 8-1.5M12 10v5m0 0l-3.5 6.5M12 15l3.5 6.5" /></svg>
+    <span>Accessibility</span>
+    <span class="a11y-badge" id="a11y-badge" hidden><span id="a11y-count">0</span><span class="sr-only"> on</span></span>
+    <svg class="a11y-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+  </button>
+  <div class="a11y-panel" id="a11y-panel" hidden>
+    <p class="a11y-title">Accessibility</p>
+    <button type="button" class="a11y-switch" id="a11y-tts" role="switch" aria-checked="false" aria-labelledby="a11y-tts-label" aria-describedby="a11y-tts-desc" data-a11y-setting="tts">
+      <span class="a11y-switch-text">
+        <span class="a11y-switch-label" id="a11y-tts-label">Read aloud</span>
+        <span class="a11y-switch-desc" id="a11y-tts-desc">Speaks the page. Move around with the arrow keys or W A S D.</span>
+      </span>
+      <span class="a11y-state" aria-hidden="true"><span class="a11y-track"><span class="a11y-thumb"></span></span><span class="a11y-state-text">Off</span></span>
+    </button>
+    <button type="button" class="a11y-switch" id="a11y-cb" role="switch" aria-checked="false" aria-labelledby="a11y-cb-label" aria-describedby="a11y-cb-desc" data-a11y-setting="cb">
+      <span class="a11y-switch-text">
+        <span class="a11y-switch-label" id="a11y-cb-label">Colorblind-friendly colors</span>
+        <span class="a11y-switch-desc" id="a11y-cb-desc">Blue instead of yellow, a ≠ sign on traits that differ, and numbered skin tones.</span>
+      </span>
+      <span class="a11y-state" aria-hidden="true"><span class="a11y-track"><span class="a11y-thumb"></span></span><span class="a11y-state-text">Off</span></span>
+    </button>
+    <div class="a11y-keys">
+      <p class="a11y-keys-title">Keys when Read aloud is on</p>
+      <dl>
+        <dt><kbd>↑</kbd> <kbd>↓</kbd> or <kbd>W</kbd> <kbd>S</kbd></dt><dd>Sections</dd>
+        <dt><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd></dt><dd>Buttons and text in a section</dd>
+        <dt><kbd>Enter</kbd> or <kbd>Space</kbd></dt><dd>Press the button</dd>
+        <dt><kbd>H</kbd></dt><dd>Hear the instructions again</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Stop speaking</dd>
+        <dt><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd></dt><dd>Turn Read aloud on or off (on any page)</dd>
+      </dl>
+    </div>
+    <p class="a11y-note" id="a11y-note">Settings are saved in this browser.</p>
+  </div>
+</div>
+
+<script>
+  import '../scripts/accessibility';
+</script>

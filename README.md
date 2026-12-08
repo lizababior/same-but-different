@@ -36,6 +36,7 @@ Live site: https://same-but-different.vercel.app. Each push to `main` deploys th
 | The comparison rule (scoring) | `src/lib/compare.ts` only |
 | Traits and life areas | `src/lib/traits.ts` only |
 | Colors, font, spacing | `src/styles/tokens.css` |
+| Accessibility menu (Read aloud, colorblind-friendly colors) | `src/components/AccessibilityMenu.astro`, `src/scripts/accessibility.ts`, `src/styles/accessibility.css`. The `data-tts-*` attributes on the Explore page tell Read aloud what the sections are (see the top of the script). |
 | Fact checks and file formats | `src/data/` |
 
 ## Prototype

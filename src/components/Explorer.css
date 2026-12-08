@@ -20,6 +20,12 @@
 .chip.unshared:not(.on) { border-style: dashed; border-color: var(--ink); }
 .swatch { width: 30px; height: 30px; border-radius: 50%; border: var(--border) solid var(--ink); padding: 0; }
 .swatch.on { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--ink); }
+/* Colorblind-friendly colors (Accessibility menu): the accent color changes in tokens.css. These cues do not need color:
+   a ≠ sign on traits only one person has, and numbers on the skin tones. */
+.swatch-num { display: none; }
+:root[data-colorblind] .swatch-num { display: inline; font-size: 13px; font-weight: 700; color: #111111; }
+:root[data-colorblind] .swatch.dark .swatch-num { color: #ffffff; }
+:root[data-colorblind] .chip.unshared::before { content: '≠'; content: '≠' / ''; margin-right: 5px; font-weight: 700; }
 
 /* life areas */
 /* The center column is never taller than the trait columns: `contain: size` keeps its content out of the

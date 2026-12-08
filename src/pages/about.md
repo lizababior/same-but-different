@@ -9,7 +9,7 @@ Same But Different shows two people side by side. You give the two people the sa
 
 ## How to use it
 1. Go to **Explore**. At the start, the two people are the same.
-2. Change one trait on one side. For example, select **Man** for the right person (both people start as Asian women). A trait that only one person has is yellow. On the other side, the same option has a dashed border.
+2. Change one trait on one side. For example, select **Man** for the right person (both people start as Asian women). A trait that only one person has is yellow (or blue with a != sign when colorblind-friendly colors are on). On the other side, the same option has a dashed border.
 3. Look at the list of life areas in the middle. Select an area to see its facts. You can only select the areas where the two people are different. Facts that apply to both people show in these areas under **Both**.
 4. Read the facts below the list. They are in groups: **Only the left person**, **Only the right person** and **Both**. If there are many facts, scroll the list.
 5. Read each fact card:
@@ -18,6 +18,12 @@ Same But Different shows two people side by side. You give the two people the sa
    - **Intersection** means that the fact is about a combination of two or more traits, for example Black women.
    - The number in brackets, for example [4], opens the original source.
 6. Change more traits to compare more groups. Select **Reset** to start again.
+
+## Accessibility
+Select **Accessibility** at the top of any page. The number on the button shows how many settings are on. Your settings are saved in this browser.
+
+- **Read aloud**: your browser reads the page out loud. Use the up and down arrow keys (or W and S) to move between the sections of the page. Use the left and right arrow keys (or A and D) to move between the buttons and text in a section. Press Enter or Space to press a button, H to hear the instructions again, and Escape to stop speaking. Alt + Shift + R turns Read aloud on or off on any page. If you use a screen reader, you do not need this setting: the site also works with screen readers.
+- **Colorblind-friendly colors**: a trait that only one person has is blue instead of yellow and has a ≠ sign, and the skin tones have numbers.
 
 ## Why we made it
 Data about unequal treatment is often in long reports and in tables that are hard to find. This site puts these facts in one place, so that anyone can compare two groups in a few clicks. We show the numbers and the sources, and you make your own conclusions.
