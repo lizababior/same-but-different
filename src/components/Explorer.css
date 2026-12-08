@@ -43,7 +43,6 @@
 .area:disabled { color: var(--muted); opacity: 0.5; cursor: default; }
 .area.sel { background: var(--soft); border-color: var(--ink); }
 .area .lbl { font-weight: 700; }
-.area .counts { font-size: 13px; font-weight: 600; }
 .hint { text-align: center; font-size: 13px; }
 
 /* facts */

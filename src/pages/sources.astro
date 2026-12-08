@@ -16,7 +16,5 @@ const sources = uniqueSources(facts);
         <li>{f.source_url ? <a href={f.source_url} target="_blank" rel="noopener noreferrer">{f.source_title}</a> : f.source_title}{f.year && `, ${f.year}`}</li>
       ))}
     </ol>
-    <h2>Other sources</h2>
-    <p class="todo">Owner: to be decided. Add background sources that are not behind a single fact.</p>
   </article>
 </Base>

@@ -55,10 +55,21 @@ This screenshot shows the first prototype. The prototype is not online. The live
 Liza Babior · Nicholas Adams · Christine Manoukian · Anthony Huynh · Macylene De Leon
 
 ## Maintenance
-Last update: 2026-11-02. Maintenance plan: not decided. Contact: not decided.
+Last update: 2026-12-06. Maintenance plan: update yearly as new data is made available. Contact: Christine Manoukian (see more info below).
 
 ## License
 Code: MIT (`LICENSE`). Fact data and site text: CC BY 4.0 (`LICENSE-DATA.md`).
 
-## AI use
-The team uses AI tools (Claude) for help with the prototype, research and code. The `ai-chats/` folder has copies of all conversations.
+## CONTACT
+Christine Manoukian
+christinemanoukian18@gmail.com
+
+## AI disclosure
+AI tools were used to help with research, writing and code. The team reviewed and checked all content and facts. The `ai-chats/` folder has copies of all conversations with AI tools.
+
+## A Note on Why
+This project is a surface level overview of the real intersectional disparities that are faced by everyday Americans belonging to marginalized groups. We make no claims of why these disadvantages exist, only that they do exist and it is important to acknowledge them. Rather this tool should encourage us to ask what the causes of such statistics are, why they began, and what we can do. Keeping these facts in mind can help us to make more conscious decisions in how we treat others and engage with our government and bring about a more equitable society.
+
+## Limitations and Accountability
+
+Our dataset aggregates findings from various sources, each using different methodologies, sample sizes, and demographic definitions. While curating these sources, we excluded statistics older than ten years to prevent outdated data from misrepresenting current conditions. However, because existing studies do not measure all groups equally, this recency filter left noticeable holes and uneven empirical coverage, particularly at under-researched intersections involving disability, religion, and sexual orientation. Because measurement blind spots shift burdens onto marginalized groups, we chose to surface these missing statistics explicitly rather than hiding them, treating each data gap as an important finding in itself that shows where institutional research falls short.
